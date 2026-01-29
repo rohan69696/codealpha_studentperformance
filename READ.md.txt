@@ -1,0 +1,25 @@
+# Student Performance Analysis
+
+## Tasks Completed
+- Task 1: Exploratory Data Analysis (EDA)
+- Task 2: Data Visualization and Insights
+
+## Dataset
+Student performance dataset containing demographic and academic details.
+
+## Tools & Technologies
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Key Insights
+- Dataset initially contained missing values in the score column.
+- Missing values were handled using mean imputation.
+- Study time shows a positive relationship with student scores.
+- Gender does not significantly affect performance.
+
+## Conclusion
+This project demonstrates the use of EDA and visualization techniques
+to understand student performance patterns.
